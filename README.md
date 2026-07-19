@@ -55,6 +55,7 @@
 - **[FATF Virtual Asset Guidelines](https://www.fatf-gafi.org/publications/fatfrecommendations/documents/guidance-rba-virtual-assets.html)** – Guidelines from the Financial Action Task Force on virtual asset regulation.
 - **[Travel Rule Information Sharing Alliance (TRISA)](https://trisa.io/)** – Open source initiative for Travel Rule compliance.
 - **[RegTech Association](https://www.regtech.org.au/)** – Industry body for regulatory technology (RegTech) solutions.
+- **[Crypto Signal Fraud Casebook](https://realcryptosignals.com/research/enforcement-actions/)** – 11 documented US enforcement actions (SEC/DOJ/CFTC) against crypto "signal" schemes, with primary-source citations; free educational reference.
 
 ## Developer Tools
 
