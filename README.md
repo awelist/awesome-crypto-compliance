@@ -36,6 +36,7 @@
 - **[IDnow](https://www.idnow.io/)** – Digital identity verification and e-signature solutions.
 - **[Shufti Pro](https://shuftipro.com/)** – KYC and AML services powered by AI.
 
+- **[FinAuth](https://finauth.io)** – KYC, identity verification, and AML onboarding for fintech and regulated businesses.
 ## AML & Risk Monitoring
 
 - **[Scorechain](https://www.scorechain.com/)** – Crypto risk monitoring and compliance software.
