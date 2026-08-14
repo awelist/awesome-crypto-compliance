@@ -37,6 +37,7 @@
 - **[Shufti Pro](https://shuftipro.com/)** – KYC and AML services powered by AI.
 
 ## AML & Risk Monitoring
+- [Solana Mint/Program Monitor (n8n)](https://github.com/DeusAcc/n8n-solana-mint-monitor) - Free n8n workflow: watches an SPL mint or Solana program ID and alerts on Telegram when a new transaction shows up, no external database, ready in 5 minutes.
 
 - **[Scorechain](https://www.scorechain.com/)** – Crypto risk monitoring and compliance software.
 - **[Crystal Blockchain](https://crystalblockchain.com/)** – Risk management and analytics platform for blockchain transactions.
