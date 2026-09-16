@@ -43,6 +43,7 @@
 - **[Crystal Blockchain](https://crystalblockchain.com/)** – Risk management and analytics platform for blockchain transactions.
 - **[ComplyAdvantage](https://complyadvantage.com/)** – AML screening and monitoring for crypto and finance.
 - **[IdentityMind](https://www.identitymind.com/)** – Risk management platform for digital identities in crypto finance.
+- **[CompliAPI](https://compliapi.com/)** – Real-time sanctions screening API for crypto addresses (any chain, ENS), emails, websites, IDs and countries against OFAC, EU, UK and 10+ lists, with PEP screening.
 
 ## Blockchain Analytics
 
