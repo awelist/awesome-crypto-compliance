@@ -36,6 +36,7 @@
 - **[Veriff](https://www.veriff.com/)** – Global identity verification platform for compliance.
 - **[IDnow](https://www.idnow.io/)** – Digital identity verification and e-signature solutions.
 - **[Shufti Pro](https://shuftipro.com/)** – KYC and AML services powered by AI.
+- **[secuveri](https://secuveri.com/industries/crypto)** – Swiss identity verification for crypto firms: ID document and NFC chip checks, liveness and face match, with EU data hosting.
 
 ## AML & Risk Monitoring
 
