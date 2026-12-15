@@ -25,9 +25,9 @@
 
 - **[Chainalysis](https://www.chainalysis.com/)** – Compliance and investigation software for blockchain-based assets.
 - **[Elliptic](https://www.elliptic.co/)** – Blockchain analytics platform for detecting illicit activity and managing risk.
+- **[Lukka](https://lukka.tech/)** – Digital asset data and analytics software for blockchain investigations and AML compliance.
 - **[TRM Labs](https://www.trmlabs.com/)** – Risk management and compliance solutions for crypto businesses.
 - **[CipherTrace](https://ciphertrace.com/)** – Cryptocurrency intelligence for AML compliance and fraud detection.
-- **[Coinfirm](https://www.coinfirm.com/)** – AML and analytics platform for blockchain-based assets.
 
 ## Travel Rule
 
