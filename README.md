@@ -61,7 +61,6 @@
 ## Regulatory Resources
 
 - **[FATF Virtual Asset Guidelines](https://www.fatf-gafi.org/publications/fatfrecommendations/documents/guidance-rba-virtual-assets.html)** – Guidelines from the Financial Action Task Force on virtual asset regulation.
-- **[Travel Rule Information Sharing Alliance (TRISA)](https://trisa.io/)** – Open source initiative for Travel Rule compliance.
 - **[RegTech Association](https://www.regtech.org.au/)** – Industry body for regulatory technology (RegTech) solutions.
 
 ## Developer Tools
