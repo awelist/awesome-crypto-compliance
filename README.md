@@ -13,6 +13,7 @@
 ## Contents
 
 - [Compliance Platforms](#compliance-platforms)
+- [Travel Rule](#travel-rule)
 - [KYC & Identity Verification](#kyc--identity-verification)
 - [AML & Risk Monitoring](#aml--risk-monitoring)
 - [Blockchain Analytics](#blockchain-analytics)
@@ -27,7 +28,12 @@
 - **[TRM Labs](https://www.trmlabs.com/)** – Risk management and compliance solutions for crypto businesses.
 - **[CipherTrace](https://ciphertrace.com/)** – Cryptocurrency intelligence for AML compliance and fraud detection.
 - **[Coinfirm](https://www.coinfirm.com/)** – AML and analytics platform for blockchain-based assets.
-- **[Notabene](https://www.notabene.id/)** – Travel Rule compliance platform for Virtual Asset Service Providers (VASPs).
+
+## Travel Rule
+
+- **[Notabene](https://notabene.id/)** – Travel Rule compliance platform for Virtual Asset Service Providers (VASPs).
+- **[OpenVASP](https://www.openvasp.org/)** – Open protocol for the Travel Rule and secure data exchange between VASPs.
+- **[TRUST](https://www.coinbase.com/travelrule)** – Interoperable solution for Travel Rule compliance.
 
 ## KYC & Identity Verification
 
@@ -60,8 +66,6 @@
 
 ## Developer Tools
 
-- **[OpenVASP](https://openvasp.org/)** – Open protocol for the Travel Rule and secure data exchange between VASPs.
-- **[TRUST](https://thetravelrule.com/)** – Interoperable solution for Travel Rule compliance.
 - **[FinClusive](https://www.finclusive.com/)** – API-based KYC and compliance infrastructure for financial inclusion.
 
 ## Communities & Organizations
