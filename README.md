@@ -32,6 +32,7 @@
 ## Travel Rule
 
 - **[21 Analytics](https://www.21analytics.co/)** – On-premises Travel Rule software for VASPs, with peer-to-peer messaging and self-hosted wallet verification.
+- **[CodeVASP](https://www.codevasp.com/)** – Travel Rule compliance platform for exchanging transfer information between VASPs.
 - **[Notabene](https://notabene.id/)** – Travel Rule compliance platform for Virtual Asset Service Providers (VASPs).
 - **[OpenVASP](https://www.openvasp.org/)** – Open protocol for the Travel Rule and secure data exchange between VASPs.
 - **[TRUST](https://www.coinbase.com/travelrule)** – Interoperable solution for Travel Rule compliance.
