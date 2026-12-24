@@ -44,6 +44,7 @@
 - **[ComplyAdvantage](https://complyadvantage.com/)** – AML screening and monitoring for crypto and finance.
 - **[IdentityMind](https://www.identitymind.com/)** – Risk management platform for digital identities in crypto finance.
 - **[XMRList AML Check](https://xmrlist.com/tools/aml-check)** – Free address screening against the OFAC SDN list and USDT/USDC freeze lists for TRC20, ERC20, BSC and Base, with no signup.
+- **[AML Safety](https://amlsafety.com/)** – Crypto wallet and transaction screening on 10 networks against OFAC, UK and EU sanctions, USDT/USDC freezes and known hack and scam wallets, with named sources and a PDF report. 3 free checks a day.
 
 ## Blockchain Analytics
 
