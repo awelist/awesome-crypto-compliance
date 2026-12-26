@@ -44,6 +44,7 @@
 - **[ComplyAdvantage](https://complyadvantage.com/)** – AML screening and monitoring for crypto and finance.
 - **[IdentityMind](https://www.identitymind.com/)** – Risk management platform for digital identities in crypto finance.
 - **[XMRList AML Check](https://xmrlist.com/tools/aml-check)** – Free address screening against the OFAC SDN list and USDT/USDC freeze lists for TRC20, ERC20, BSC and Base, with no signup.
+- **[TxGuard](https://github.com/idioma/txguard)** – Open-source (MIT) pre-sign transaction simulation, malicious-address and sanctions/drainer risk screening, EIP-712 signature firewall, and token risk API/MCP server across 6 EVM chains and Solana with EIP-191 signed verdicts.
 
 ## Blockchain Analytics
 
